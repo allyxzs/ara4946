@@ -1,0 +1,10 @@
+name: ara4946
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Wood & Joinery Organizer — wood & joinery organizer with cards, collections, records and shared responsibilities (ARA 4946, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4946:
+    main: src/main.cr
